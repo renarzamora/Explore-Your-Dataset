@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+temp/
+*.csv
+
+# Streamlit
+.streamlit/
+
+# Secrets
+.env
